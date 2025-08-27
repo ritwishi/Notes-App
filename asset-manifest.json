@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/Notes-App/static/js/main.7db9b4bb.js",
+    "index.html": "/Notes-App/index.html",
+    "main.7db9b4bb.js.map": "/Notes-App/static/js/main.7db9b4bb.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.7db9b4bb.js"
+  ]
+}
